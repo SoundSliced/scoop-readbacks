@@ -1,12 +1,12 @@
 {
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Local-first aviation recording investigation workbench",
   "homepage": "https://readbacks.pages.dev/",
   "license": "Proprietary",
   "architecture": {
     "64bit": {
-      "url": "https://readbacks.pages.dev/downloads/releases/0.2.0/Readbacks-0.2.0-windows-x64.zip",
-      "hash": "sha256:aede05ecd66f21c4ce5d440550e358a2387026fa7329f21753862c29b141e534"
+      "url": "https://readbacks.pages.dev/downloads/releases/0.3.0/Readbacks-0.3.0-windows-x64.zip",
+      "hash": "sha256:42fa0570a00f1ec52bb39038618d43f3d991fc8c6d7007008958d6e3ebf7a559"
     }
   },
   "bin": "readbacks.exe",
