@@ -1,12 +1,12 @@
 {
-  "version": "0.7.0",
+  "version": "0.7.1",
   "description": "Local-first aviation recording investigation workbench",
   "homepage": "https://soundsliced.com/readbacks/",
   "license": "Proprietary",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/SoundSliced/readbacks-releases/releases/download/v0.7.0/Readbacks-0.7.0-windows-x64.zip",
-      "hash": "sha256:fe9da8e7f819fc4e98b8846315c32c4726a3a320eed18945d71c4a710d4a8673"
+      "url": "https://github.com/SoundSliced/readbacks-releases/releases/download/v0.7.1/Readbacks-0.7.1-windows-x64.zip",
+      "hash": "sha256:b6c6a8e8ab82a4d0326f46fce2452b9b6079295539b4bfd518a7ed2a843aa8c6"
     }
   },
   "bin": "readbacks.exe",
